@@ -4,7 +4,7 @@ app: Eventlight
 slug: eventlight
 doc: privacy-policy
 effective: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-29
 contact: privacy@aychlabs.com
 coppa: false
 accent: "#E8B65A"
@@ -22,13 +22,13 @@ Eventlight saves the following in its private storage on your device. It never l
 
 | Data | What it's used for |
 |---|---|
-| Countdowns: title, date, time, time zone, category, repeat rule, "time since" wording and reminder choices | Showing your countdowns in the app and on widgets |
-| Settings: theme, custom colors, "Show seconds on widgets" and default reminders | Remembering how you like the app to look and behave |
-| Background photos you choose | Eventlight keeps its own resized copy (about 2048 pixels on the long side) plus crop positions for each widget size. Your original photo is not changed. |
-| Widget setups | Remembering which countdowns each home-screen widget shows |
+| Countdowns: title, date, time, time zone, category, repeat rule, "time since" wording, background and reminder choices | Showing your countdowns in the app and on widgets, and sending the reminders you turn on |
+| Settings: theme, recently used custom colors, "Show seconds on widgets" and default reminders | Remembering how you like the app to look and behave |
+| Background photos you choose | Eventlight keeps its own resized copy (about 2048 pixels on the long side, with location and other photo details removed) plus the focus point you set. Your original photo is not changed. |
+| Widget setups | Remembering which countdowns each home-screen widget shows and its style |
 | Unlock status | A saved copy of whether you've bought the unlock, so widgets can show the right content without asking Google Play each time |
 
-Eventlight only receives the photos you pick for a background. It does not scan, read or upload the rest of your photo library.
+Eventlight only receives the photos you pick for a background, using Android's photo picker. It does not scan, read or upload the rest of your photo library, and it does not ask for access to your photos or files.
 
 ### Information Google Play provides to us
 
@@ -69,12 +69,12 @@ Eventlight asks for permissions only when a feature needs them, and every featur
 
 | Permission | Why |
 |---|---|
-| Alarms & reminders | Lets widgets roll over exactly on time and show live seconds. Without it, widgets show days instead ("31 days", "Tomorrow", "Today"). |
-| Notifications | Sends the optional reminders you turn on (1 month, 1 week and 1 day before an event). Reminders are scheduled on your phone; no notification server is involved. |
-| Run at startup | Restarts widget updates after your phone restarts. |
+| Alarms & reminders | Lets widgets roll over exactly on time, show live seconds and deliver reminders on time. Without it, widgets show days instead ("31 days", "Tomorrow", "Today") and reminders may arrive a few minutes late. |
+| Notifications | Sends the optional reminders you turn on: 1 month, 1 week or 1 day before an event, on the day, and a yearly anniversary for past events. Reminders are off until you turn them on, and the app asks for this permission only then. They are scheduled on your phone; no notification server is involved. |
+| Run at startup | Restarts widget updates and scheduled reminders after your phone restarts. |
 | Google Play billing | Lets you buy and restore the one-time unlock through Google Play. |
 
-Eventlight does not request access to your location, contacts, camera, microphone or advertising ID.
+Eventlight does not request access to your location, contacts, camera, microphone, photo library or advertising ID.
 
 ## Third-Party Services
 
@@ -90,7 +90,7 @@ Google's privacy policy is at [policies.google.com/privacy](https://policies.goo
 
 ## Data Retention
 
-- **Data on your phone** stays until you delete it in the app, clear Eventlight's storage, or uninstall the app. Uninstalling removes all of Eventlight's data from your phone.
+- **Data on your phone** stays until you delete it in the app, clear Eventlight's storage, or uninstall the app. Uninstalling removes all of Eventlight's data from your phone. When you delete a countdown or remove its photo, Eventlight deletes its copy of that photo.
 - **Your Google backup** is kept and deleted by Google according to Google's backup rules. You can delete it from your Google account at any time.
 - **Order records** are kept for 7 years after the purchase, to meet tax and accounting requirements.
 - **Emails** are kept for 2 years after our last message with you, then deleted. You can ask us to delete them sooner.
