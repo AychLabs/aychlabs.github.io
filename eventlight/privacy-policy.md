@@ -4,13 +4,13 @@ app: Eventlight
 slug: eventlight
 doc: privacy-policy
 effective: 2026-11-24
-updated: 2026-11-29
+updated: 2026-12-04
 contact: privacy@aychlabs.com
 coppa: false
 accent: "#E8B65A"
 ---
 
-Eventlight is a countdown app made by Aych Labs LLC. It is built to work entirely on your phone: there are no accounts, no ads and no analytics, and we don't run any servers that receive your countdowns. This policy explains what that means, what little information does reach us, and the choices you have.
+Eventlight is a countdown app made by Aych Labs LLC. It is built to work entirely on your phone: there are no accounts, no ads and no analytics of our own, and we don't run any servers that receive your countdowns. The only part that talks to the internet is Google's Play Billing Library, which handles the optional Pro purchase (see "Google Play purchases" under "Information We Collect" below). This policy explains what that means, what little information does reach us, and the choices you have.
 
 ## Information We Collect
 
@@ -26,15 +26,19 @@ Eventlight saves the following in its private storage on your device. It never l
 | Settings: theme, recently used custom colors, "Show seconds on widgets" and default reminders | Remembering how you like the app to look and behave |
 | Background photos you choose | Eventlight keeps its own resized copy (about 2048 pixels on the long side, with location and other photo details removed) plus the focus point you set. Your original photo is not changed. |
 | Widget setups | Remembering which countdowns each home-screen widget shows and its style |
-| Unlock status | A saved copy of whether you've bought the unlock, so widgets can show the right content without asking Google Play each time |
+| Pro status | A saved copy of whether you own Eventlight Pro, so widgets can show the right content without asking Google Play each time |
 
 Eventlight only receives the photos you pick for a background, using Android's photo picker. It does not scan, read or upload the rest of your photo library, and it does not ask for access to your photos or files.
 
 ### Information Google Play provides to us
 
-- **Purchases.** If you buy the Eventlight unlock, Google Play handles the payment. Google gives us limited order information (for example an order number, the date, the product and the price). We never see your card or bank details.
+- **Purchases.** If you buy Eventlight Pro, Google Play handles the payment. Google gives us limited order information (for example an order number, the date, the product and the price). We never see your card or bank details.
 - **Crash and performance reports.** If you've allowed your phone to share usage and diagnostics data with Google, Google Play gives developers crash reports and performance statistics (for example the device model, Android version, app version and technical details of the error). These reports do not include your countdowns and do not identify you to us.
 - **Store statistics and reviews.** Google Play shows us overall numbers such as installs and ratings, and any public review you choose to post.
+
+### Google Play purchases
+
+Eventlight Pro is a one-time purchase made through Google Play. Eventlight uses Google's Play Billing Library to show the price, start a purchase and check whether you own Pro. Your payment details go to Google, never to us, and we don't receive your name, email or card. The Billing Library also sends Google technical information about how it is used (for example, which billing functions were called and whether they succeeded), which Google uses to run and improve Google Play billing. This is handled by Google under the [Google Privacy Policy](https://policies.google.com/privacy). Eventlight itself has no servers, accounts, ads or analytics; your countdowns and photos stay on your phone (and in your own Android backup, if you have it on).
 
 ### Information you send us
 
@@ -72,17 +76,19 @@ Eventlight asks for permissions only when a feature needs them, and every featur
 | Alarms & reminders | Lets widgets roll over exactly on time, show live seconds and deliver reminders on time. Without it, widgets show days instead ("31 days", "Tomorrow", "Today") and reminders may arrive a few minutes late. |
 | Notifications | Sends the optional reminders you turn on: 1 month, 1 week or 1 day before an event, on the day, and a yearly anniversary for past events. Reminders are off until you turn them on, and the app asks for this permission only then. They are scheduled on your phone; no notification server is involved. |
 | Run at startup | Restarts widget updates and scheduled reminders after your phone restarts. |
-| Google Play billing | Lets you buy and restore the one-time unlock through Google Play. |
+| Google Play billing | Lets you buy and restore Eventlight Pro, a one-time purchase, through Google Play. |
+| Internet | Used only by Google's Play Billing Library to talk to Google Play (price, purchase, Pro check, and the library's own usage logging). Eventlight itself sends nothing over the internet. |
+| Network state | Added by Google's Play Billing Library so its logging waits for a network connection. Eventlight doesn't use it. |
 
 Eventlight does not request access to your location, contacts, camera, microphone, photo library or advertising ID.
 
 ## Third-Party Services
 
-Eventlight contains no advertising, analytics or crash-reporting SDKs (for example, no Firebase). The only outside services involved are:
+Eventlight contains no advertising, analytics or crash-reporting SDKs of its own (for example, no Firebase). Google's Play Billing Library, which handles the Pro purchase, sends Google its own usage information as described above. The only outside services involved are:
 
 | Service | Provider | What it receives |
 |---|---|---|
-| Google Play (app distribution, billing, crash reports) | Google LLC | Your purchase and payment details, which you give directly to Google; crash and performance data if you've allowed your phone to share diagnostics |
+| Google Play (app distribution, billing, crash reports) | Google LLC | Your purchase and payment details, which you give directly to Google; the Play Billing Library's usage information; crash and performance data if you've allowed your phone to share diagnostics |
 | Android Backup Service | Google LLC | A copy of Eventlight's data in your Google account, if backup is on |
 | Zoho Mail | Zoho Corporation | Emails you send to an @aychlabs.com address |
 

@@ -4,7 +4,7 @@ app: Eventlight
 slug: eventlight
 doc: delete-account
 effective: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-04
 contact: privacy@aychlabs.com
 coppa: false
 accent: "#E8B65A"
@@ -12,7 +12,7 @@ accent: "#E8B65A"
 
 This page explains how to delete your Eventlight data. Eventlight is developed by Aych Labs LLC. Eventlight has no user accounts and no servers that store your countdowns: everything lives on your phone, so deleting your data happens on your phone.
 
-> **Important:** Deleting Eventlight's data does not cancel or remove your unlock purchase. Your purchase belongs to your Google account, and you can restore it anytime with **Restore purchase** in Eventlight's Settings.
+> **Important:** Deleting Eventlight's data does not cancel or remove your Eventlight Pro purchase. Your purchase belongs to your Google account, and you can restore it anytime with **Restore purchase** in Eventlight's Settings.
 
 ## Delete Your Entire Account
 
@@ -36,14 +36,14 @@ Aych Labs does not hold your countdowns, so there is nothing of that kind for us
 
 - **Email:** [privacy@aychlabs.com](mailto:privacy@aychlabs.com)
 - **Subject line:** `Eventlight Data Deletion Request`
-- **Include:** the email address you contacted us from (if any) and, if you bought the unlock, your Google Play order number (it starts with "GPA." and is in your Google Play purchase receipt email).
+- **Include:** the email address you contacted us from (if any) and, if you bought Eventlight Pro, your Google Play order number (it starts with "GPA." and is in your Google Play purchase receipt email).
 
 ## Delete Specific Data Only
 
 You can delete individual pieces of data without clearing everything:
 
 - **A countdown:** open the countdown, tap **Edit**, then tap **Delete countdown**. This also deletes any background photo copy saved for that countdown.
-- **A background photo:** open the countdown, tap **Edit**, and choose one of the theme backgrounds instead of the photo. Eventlight deletes its copy of the photo.
+- **A background photo:** open the countdown, tap **Edit**, then **Remove photo** (or choose a theme or color instead). Eventlight deletes its copy of the photo.
 - **A widget's setup:** press and hold the widget on your home screen and tap **Remove**. Eventlight deletes that widget's settings.
 - **Reminders:** turn off reminders for a countdown in its **Edit** screen.
 - **Emails or purchase records we hold:** email [privacy@aychlabs.com](mailto:privacy@aychlabs.com) with the subject line `Partial Data Deletion Request` and say which data you want deleted.
@@ -56,7 +56,7 @@ When you clear Eventlight's storage or uninstall the app, the following are perm
 - App settings and custom theme colors
 - Eventlight's copies of your background photos (your original photos in your gallery are not affected)
 - Widget setups
-- The saved copy of your unlock status
+- The saved copy of your Eventlight Pro status
 
 When you email a deletion request, we delete your emails and any copies of purchase records we're allowed to delete.
 
@@ -64,7 +64,7 @@ When you email a deletion request, we delete your emails and any copies of purch
 
 | Item | Why it's kept | How long |
 |---|---|---|
-| Your unlock purchase | It belongs to your Google account so you can restore it on any phone. It is held by Google Play, not by Aych Labs. | As long as Google keeps your purchase history |
+| Your Eventlight Pro purchase | It belongs to your Google account so you can restore it on any phone. It is held by Google Play, not by Aych Labs. | As long as Google keeps your purchase history |
 | Your Google backup of Eventlight's data | It's stored in your Google account, which Aych Labs cannot access | Until you delete it, or until Google removes it under its backup rules |
 | Order records | Required for tax and accounting | 7 years after the purchase |
 
